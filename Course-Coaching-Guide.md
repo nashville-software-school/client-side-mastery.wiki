@@ -2,6 +2,8 @@ Welcome to the Coaching Guide for the Client Side Mastery course. This wiki is f
 
 ## Book 2 - The Novice
 
-Course context and guides
+[Concept coaching tips](concepts)
+
 Group project construction
+
 Timing and cadence
