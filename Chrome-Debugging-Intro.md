@@ -10,13 +10,13 @@
 
 ### Context and Purpose
 
-### Live Code
+### Live Code 1
 
-### Lightning Exercise
+### Lightning Exercise 
 
-### Live Code
+### Live Code 2
 
-### Lightning Exercise
+### Lightning Exercise 2
 
 ## Concrete Exercises
 
