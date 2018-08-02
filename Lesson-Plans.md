@@ -1,0 +1,1 @@
+Lesson Plans for each chapter in the client side course
