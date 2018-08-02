@@ -1,1 +1,1 @@
-Welcome to the client-side-mastery wiki!
+Welcome to the NSS Client Side course Wiki
