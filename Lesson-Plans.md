@@ -1,10 +1,2 @@
-Lesson Plans for each chapter in the client side course
+[Book 1 Lesson Plans](book-1)
 
-## Debugging in Chrome
-
-* [Introduction to Debugging JavaScript with Chrome Developer Tools](chrome-debugging-intro)
-
-
-## Debugging with Visual Studio Code
-
-* [Introduction to Debugging JavaScript with Visual Studio Code](code-debugging-intro-js)
