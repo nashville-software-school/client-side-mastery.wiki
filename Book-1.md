@@ -1,4 +1,4 @@
-Lesson Plans for each chapter in the client side course
+Lesson plans for each chapter in Book 1 of the client side course
 
 ## Debugging in Chrome
 
