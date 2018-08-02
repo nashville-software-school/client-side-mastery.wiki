@@ -14,9 +14,9 @@
 
 ### Lightning Exercise 
 
-### Live Code 2
+### Live Code _n_
 
-### Lightning Exercise 2
+### Lightning Exercise _n_
 
 ## Concrete Exercises
 
