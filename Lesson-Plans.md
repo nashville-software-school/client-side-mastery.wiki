@@ -1,2 +1,2 @@
-[Book 1 Lesson Plans](book-1)
+[Book 2 Lesson Plans](Book-2)
 
