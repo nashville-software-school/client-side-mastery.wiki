@@ -29,14 +29,27 @@ By the end of this end of this lesson, a student should be able to do
 1. Identifying available sources
 1. Know how to use mouse hover to see current value of variable
 1. Using Network tab to identify 404 reponses
+1. Understand what an error/exception is
 
 ## Overview
+
+You will be showing students how to use the Chrome developer tools to identify, and track their code to find out where errors are occuring, and why.
 
 ## Timeline
 
 ### Context and Purpose
 
+The purpose of us showing this to students is because 80% of a developer's time, when working on software features, is spent using the debugging tools to understand how the code works, and how to identify the source of bugs. Employers in the Nashville area have identified that this is one of the top 3 skills that our graduates should be proficient at.
+
 ### Live Code 1
+
+```js
+const name = "Fred"
+
+if (nmae === "Fred") {
+   console.log("Hello Fred")
+}
+```
 
 ### Lightning Exercise 
 
