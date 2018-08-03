@@ -142,6 +142,6 @@ Tell students to change the name of the file in index.html so they can play arou
 
 Tell students that we expect them to start using these tools, and that the developer tools should **always** be open when they come ask a question. They must be able to have the code open in the Sources tab. They must understand how to get to Network tab and see if there is a 404 status code or not.
 
+## Instructor Notes
 
-
-
+[Jisie notes](jisie-notes)
