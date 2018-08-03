@@ -1,4 +1,6 @@
-## Prerequisite Tools/Concepts
+## Prerequisite Concepts
+
+## Required Setup
 
 ## Review of Previous Concept
 
