@@ -20,16 +20,16 @@
 
 By the end of this end of this lesson, a student should be able to do 
 
+1. Understand what an error/exception is
 1. Get to the source of the error
+1. Use breakpoints
 1. Step through logic in debugger
 1. Watch variables
-1. Use breakpoints
-1. Use of `debugger`
 1. Opening different sources
 1. Identifying available sources
 1. Know how to use mouse hover to see current value of variable
 1. Using Network tab to identify 404 reponses
-1. Understand what an error/exception is
+
 
 ## Overview
 
@@ -96,6 +96,7 @@ for (let i = 0; i < 5; i++) {
 1. Add a breakpoint on line 4
 1. Refresh browser
 1. Explain how the execution halts on that line of code
+1. Show how to add `i` to the watched variables
 1. Use step over icon or Cmd+' to go one line at a time to show line 5 never gets executed
 1. Refresh again and show play button or Cmd+\ to let it run until next breakpoint
 1. Remove breakpoint
@@ -114,12 +115,33 @@ for (let i = 0; i <= colors.length; i++) {
 }
 ```
 
-### Live Code _n_
+### Live Code 3
 
-### Lightning Exercise _n_
+1. Show students how to use the `Show navigator` icon to open panel that lists all static files that were downloaded
+1. Show students how to use Cmd+P to open a specific file
+
+### Live Code 4
+
+> Objective: Using Network tab to identify 404 reponses
+
+1. Change the name of the JavaScript file in index.html.
+1. Refresh browser
+1. Show students Network tab, highlight that it's red, describe 404 status code
+1. You named the file incorrectly. Go check your index.html
+
+### Lightning Exercise 4
+
+Tell students to change the name of the file in index.html so they can play around with the debugger themselves.
+
 
 ## Concrete Exercises
 
 ## Abstract Challenges
 
 ## Setup for Future Learning
+
+Tell students that we expect them to start using these tools, and that the developer tools should **always** be open when they come ask a question. They must be able to have the code open in the Sources tab. They must understand how to get to Network tab and see if there is a 404 status code or not.
+
+
+
+
