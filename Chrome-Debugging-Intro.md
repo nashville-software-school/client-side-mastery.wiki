@@ -75,6 +75,44 @@ if (age < drnikingAge) {
 
 Use your developer tools to read the error, show the error in the sources tab. Then fix the error in your editor.
 
+### Live Code 2
+
+1. Breakpoints
+1. Watching variables
+
+```js
+const message = "You're done"
+
+for (let i = 0; i < 5; i++) {
+    if (i === 5) {
+        console.log(mesage)
+    } else {
+        console.log(`You are current at ${i}`)
+    }
+}
+```
+
+1. Show that it doesn't output what you expect
+1. Add a breakpoint on line 4
+1. Refresh browser
+1. Explain how the execution halts on that line of code
+1. Use step over icon or Cmd+' to go one line at a time to show line 5 never gets executed
+1. Refresh again and show play button or Cmd+\ to let it run until next breakpoint
+1. Remove breakpoint
+1. Fix condition which exposes undefined error
+1. Show steps from live code 1 to fix that error
+
+### Lightning Exercise 2
+
+You need to debug this code to make sure you `console.log()` each of the colors in the array, and nothing else.
+
+```js
+const colors = ["Red", "Orange", "Periwinkle", "Goldenrod", "Tomato", "Dodger Blue"]
+
+for (let i = 0; i <= colors.length; i++) {
+    console.log(colors[0])
+}
+```
 
 ### Live Code _n_
 
