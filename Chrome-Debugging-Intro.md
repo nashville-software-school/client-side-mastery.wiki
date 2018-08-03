@@ -51,6 +51,13 @@ if (nmae === "Fred") {
 }
 ```
 
+Put this code into Quokka/Dev Tools/Project and show the exception that JavaScript throws.
+
+1. Explain that Chrome will display red text in the Console tab. Show them how to read it.
+1. Show them how to click on the damn filename and line number to show exactly where the error is.
+1. Explain what undefined even means
+1. Show students that clicking on error will switch to Sources, but hitting Escape will bring up Console beneath the source view
+
 ### Lightning Exercise 
 
 ### Live Code _n_
