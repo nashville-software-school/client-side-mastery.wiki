@@ -57,8 +57,24 @@ Put this code into Quokka/Dev Tools/Project and show the exception that JavaScri
 1. Show them how to click on the damn filename and line number to show exactly where the error is.
 1. Explain what undefined even means
 1. Show students that clicking on error will switch to Sources, but hitting Escape will bring up Console beneath the source view
+1. Fix the error in the editor
+1. Refresh and done
 
 ### Lightning Exercise 
+
+```js
+const drinkingAge = 21
+const age = 35
+
+if (age < drnikingAge) {
+    console.log("You can't drink here")
+} else {
+    console.log("Have a beer")
+}
+```
+
+Use your developer tools to read the error, show the error in the sources tab. Then fix the error in your editor.
+
 
 ### Live Code _n_
 
