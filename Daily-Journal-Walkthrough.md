@@ -114,11 +114,11 @@ Have students create their API Manager module and save entries when the save but
 1. In order to list the individual entries, we need the data and then use the entry component module to create the HTML representation.
 1. A common pattern is to create a separate component which has the responsibility of displaying a list of individual components. Create the `EntryList` module. It should require API Manager and Entry Component modules.
 
-Create the `getEntries` method on the API Manager object
+Create the `getEntries` method on the API Manager object, but don't write implementation.
 
 ### Lightning Exercise 6
 
-Add the `getEntries` method to the object you created in the APIManager module
+Add the `getEntries` method, using `fetch`, to the object you created in the APIManager module
 
 ### Lightning Exercise 7
 
