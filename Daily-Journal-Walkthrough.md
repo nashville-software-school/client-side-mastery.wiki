@@ -32,6 +32,8 @@ Then the user should see the entry form
 
 And if there are current entries, they should be listed beneath the form
 
+---
+
 Given the user has filled out all form fields
 
 When the user clicks on the save affordance
@@ -48,6 +50,8 @@ And the HTML representation should have the following content
 1. Content of entry
 1. Date of entry
 1. Delete hyperlink
+
+---
 
 Given the user wants to remove a journal entry
 
