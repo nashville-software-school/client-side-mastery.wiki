@@ -99,3 +99,75 @@ Explain that one of the reasons Flexbox was developed was for a developer to cha
 
 1. You should use Flexbox for your first group project
 2. Other group projects (mention Nutshell) and exercises will require specific HTML layouts which you can use Flexbox to achieve
+
+# Resources
+
+## HTML
+
+```html
+	<nav>
+		<ul class="nav">
+			<li><a href="#">Kittens</a></li>
+			<li><a href="#">Puppies</a></li>
+			<li><a href="#">Monitor Lizzzerd</a></li>
+		</ul>
+	</nav>
+
+	<div class="container">
+		<article class="animal">
+			<header>Curled up kitten</header>
+			<section>
+				<img src="https://i.redditmedia.com/dYE5ZY20eklitx3Ur44O8O3lI-G2vZ7nG2RL5XP1xQI.jpg?s=9d48ad1c1e3edb3191884e4b6c2d36ec" alt="">
+			</section>
+			<footer><a href="https://www.reddit.com/r/aww/comments/4x4d7b/theres_cute_and_then_theres_baby_kitten_cute/">Source</a></footer>
+		</article>
+
+		<article class="animal">
+			<header>Curled up kitten</header>
+			<section>
+				<img src="https://i.redditmedia.com/dYE5ZY20eklitx3Ur44O8O3lI-G2vZ7nG2RL5XP1xQI.jpg?s=9d48ad1c1e3edb3191884e4b6c2d36ec" alt="">
+			</section>
+			<footer><a href="https://www.reddit.com/r/aww/comments/4x4d7b/theres_cute_and_then_theres_baby_kitten_cute/">Source</a></footer>
+		</article>
+
+		<article class="animal">
+			<header>Curled up kitten</header>
+			<section>
+				<img src="https://i.redditmedia.com/dYE5ZY20eklitx3Ur44O8O3lI-G2vZ7nG2RL5XP1xQI.jpg?s=9d48ad1c1e3edb3191884e4b6c2d36ec" alt="">
+			</section>
+			<footer><a href="https://www.reddit.com/r/aww/comments/4x4d7b/theres_cute_and_then_theres_baby_kitten_cute/">Source</a></footer>
+		</article>
+
+		<article class="animal">
+			<header>Curled up kitten</header>
+			<section>
+				<img src="https://i.redditmedia.com/dYE5ZY20eklitx3Ur44O8O3lI-G2vZ7nG2RL5XP1xQI.jpg?s=9d48ad1c1e3edb3191884e4b6c2d36ec" alt="">
+			</section>
+			<footer><a href="https://www.reddit.com/r/aww/comments/4x4d7b/theres_cute_and_then_theres_baby_kitten_cute/">Source</a></footer>
+		</article>
+
+		<article class="animal">
+			<header>Curled up kitten</header>
+			<section>
+				<img src="https://i.redditmedia.com/dYE5ZY20eklitx3Ur44O8O3lI-G2vZ7nG2RL5XP1xQI.jpg?s=9d48ad1c1e3edb3191884e4b6c2d36ec" alt="">
+			</section>
+			<footer><a href="https://www.reddit.com/r/aww/comments/4x4d7b/theres_cute_and_then_theres_baby_kitten_cute/">Source</a></footer>
+		</article>
+
+		<article class="animal">
+			<header>Curled up kitten</header>
+			<section>
+				<img src="https://i.redditmedia.com/dYE5ZY20eklitx3Ur44O8O3lI-G2vZ7nG2RL5XP1xQI.jpg?s=9d48ad1c1e3edb3191884e4b6c2d36ec" alt="">
+			</section>
+			<footer><a href="https://www.reddit.com/r/aww/comments/4x4d7b/theres_cute_and_then_theres_baby_kitten_cute/">Source</a></footer>
+		</article>
+
+		<article class="animal">
+			<header>Curled up kitten</header>
+			<section>
+				<img src="https://i.redditmedia.com/dYE5ZY20eklitx3Ur44O8O3lI-G2vZ7nG2RL5XP1xQI.jpg?s=9d48ad1c1e3edb3191884e4b6c2d36ec" alt="">
+			</section>
+			<footer><a href="https://www.reddit.com/r/aww/comments/4x4d7b/theres_cute_and_then_theres_baby_kitten_cute/">Source</a></footer>
+		</article>
+	</div>
+```
