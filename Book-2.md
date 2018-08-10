@@ -7,5 +7,5 @@ Lesson plans for each chapter in Book 2 of the client side course
 * [Introduction to Github Workflow](github-intro)
 * [Semantic HTML](semantic-html)
 * [CSS Selectors](css-selectors)
-* [Flebox](flexbox-intro)
+* [Flexbox](flexbox-intro)
 
