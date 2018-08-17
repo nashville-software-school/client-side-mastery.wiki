@@ -30,7 +30,7 @@ The command line is where you actually type in the commands.
 
 ### Context and Purpose
 
-The terminal is where you communicate directly with your machine and its file system. You use it to issue commands for creating, moving, and even editing files, as well as for running programs. You are used to doing these things via the operating system ( Windows, OSX, Ubuntu ), but as a developer you can much much more quickly and efficiently by interfacing directly with your computer using the terminal. 
+The terminal is where you communicate directly with your machine and its file system. You use it to issue commands for creating, moving, and even editing files, as well as for running programs. You are used to doing these things via the operating system ( Windows, OSX, Ubuntu ), but as a developer you can work much more quickly and efficiently by interfacing directly with your computer using the terminal. 
 
 ### Live Code 1
 
