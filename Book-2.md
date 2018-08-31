@@ -8,4 +8,5 @@ Lesson plans for each chapter in Book 2 of the client side course
 * [Semantic HTML](semantic-html)
 * [CSS Selectors](css-selectors)
 * [Flexbox](flexbox-intro)
+* [Object.create](object-create)
 
