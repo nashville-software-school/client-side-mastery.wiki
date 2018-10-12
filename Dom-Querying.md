@@ -1,6 +1,6 @@
 ## Prerequisite Concepts
 1. CSS selectors
-1. Intro to javascript (loops, conditions, arrays)
+1. Intro to Javascript (loops, conditions, arrays)
 
 ## Required Setup
 N/A
