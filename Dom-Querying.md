@@ -30,6 +30,7 @@ In the past, developers would have to write each HTML page separately. By having
 1. Add the following to JS
   ```js
        const headerEl = document.querySelector("#blog__header")
+  ```
 4. Show the result
 1. Add the following to JS
   ```js
