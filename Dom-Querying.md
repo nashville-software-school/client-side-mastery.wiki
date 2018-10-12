@@ -29,21 +29,25 @@ In the past, developers would have to write each HTML page separately. By having
 1. Explain how to get a reference by id and class using `document.querySelector()`
 1. Add the following to JS
   ```js
+       const headerEl = document.querySelector("#blog__header")
+4. Show the result
+1. Add the following to JS
+  ```js
        const sectionEl = document.querySelector(".article__section")
   ```
-4. Explain why it returns only the first component
+6. Explain why it returns only the first component
 1. Add the following to JS
   ```js
        const footerEl = document.querySelector(".article__footer")
   ```
-6. Explain why it returns only the third component
+8. Explain why it returns only the third component
 1. Add the following to JS
   ```js
        const smallTextEl = document.querySelector(".smallText")
        smallTextEl.classList.remove("smallText")
        smallTextEl.classList.add("largeText")
   ```
-8. Explain how add and remove class works
+10. Explain how add and remove class works
 
 ### Lightning Exercise 
 1. Make a basic `index.html` page with an `h1` tag that says "My Favorite Snack" and an `p` tag that contains the string "Spicy Nacho Cheese Doritos and an icy cold Coca-Cola"
