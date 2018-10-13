@@ -3,7 +3,7 @@
 1. Javascript methods (arrays, objects, DOM elements, strings)
 
 ## Required Setup
-N/A
+**Note: If you are using Quokka for demonstration purposes you will have to console log to see results
 
 ## Review of Previous Concept
 
