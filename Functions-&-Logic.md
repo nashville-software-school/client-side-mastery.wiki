@@ -17,7 +17,7 @@ Developers use **objects** called functions to perform particular tasks or actio
 ## Timeline
 
 ### Context and Purpose
-If variables are the nouns of programming, then functions are the verbs of programming. Developers use functions to perform actions and to keep code DRY and organized. Functions are reusable so, if we find we're repeating lines of code in a program, chances are we want to condense those repeated lines into one block of code and place it inside a function. Functions can also keep our code organized assuming we take a 'call it what it does' naming convention approach.
+If variables are the nouns of programming, then functions are the verbs of programming. Developers use functions to perform actions and to keep code efficient or **DRY** and organized. Functions are reusable so, if we find we're repeating lines of code in a program, chances are we want to condense those repeated lines into one block of code and place it inside a function. Functions can also keep our code organized assuming we take a 'call it what it does' naming convention approach.
 
 ### Live Code 1
 1. Show the basic function format
