@@ -33,7 +33,7 @@ If variables are the nouns of programming, then functions are the verbs of progr
        sayMyNameFatArrow = () => `My name is ${<add a name here}`;
   ```
 5. Explain fat arrow format and difference between simple return and more complex instruction set
-1. Add this line to JS (replace sayMyNameFatArrow)
+1. Add this line to JS (replace `sayMyNameFatArrow`)
   ```js
        sayMyNameFatArrow = () => {
          let string = `My name is `;
