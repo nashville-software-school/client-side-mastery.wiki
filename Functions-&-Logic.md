@@ -30,12 +30,12 @@ If variables are the nouns of programming, then functions are the verbs of progr
 3. Explain the basic pieces of the makeup of a function
 1. Add this line to JS
   ```js
-       sayMyNameFatArrow = () => `My name is ${<add a name here}`;
+       const sayMyNameFatArrow = () => `My name is ${<add a name here}`;
   ```
 5. Explain fat arrow format and difference between simple return and more complex instruction set
 1. Add this line to JS (replace `sayMyNameFatArrow`)
   ```js
-       sayMyNameFatArrow = () => {
+       const sayMyNameFatArrow = () => {
          let string = `My name is `;
          return string + `<add a name here>`;
        }
@@ -50,7 +50,7 @@ If variables are the nouns of programming, then functions are the verbs of progr
 1. Explain how arguments become variables as parameters
 1. Add this line to JS
   ```js
-       sayMyNameUpperCase = (name) => `${name}`.toUpperCase();
+       const sayMyNameUpperCase = (name) => `${name}`.toUpperCase();
   ```
 16. Explain how functions can be used to manipulate data
 1. Demo a manipulated return
@@ -70,8 +70,8 @@ If variables are the nouns of programming, then functions are the verbs of progr
 ### Live Code 2
 1. Add this line to JS
   ```js
-       getMyFullName = (first, last) => `${first} ${last}`
-       sayMyFullName = () => getMyFullName(<add a first name>, <add a last name>);
+       const getMyFullName = (first, last) => `${first} ${last}`
+       const sayMyFullName = () => getMyFullName(<add a first name>, <add a last name>);
   ```
 2. Explain how a function can call another function
 
@@ -86,11 +86,11 @@ If variables are the nouns of programming, then functions are the verbs of progr
 1. Explain how a function can be passed as an argument to another function by passing it's reference (called a lambda)
 1. Add this line to JS
   ```js
-       add = (num1, num2) => {
+       const add = (num1, num2) => {
          return num1 + num2
        }
 
-       performAction(numberOne, numberTwo, action) {
+       const performAction(numberOne, numberTwo, action) {
          action(numberOne, numberTwo);
        }
   ```
@@ -98,7 +98,7 @@ If variables are the nouns of programming, then functions are the verbs of progr
 1. This will return `undefined`. Add the return statement to the `performAction` function to illustrate importance of return
 1. Add this line to JS
   ```js
-       subtract = (num1, num2) => {
+       const subtract = (num1, num2) => {
          return num1 - num2
        }
   ```
